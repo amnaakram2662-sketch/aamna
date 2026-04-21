@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LearnPro LMS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* Global */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Roboto',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#eef2f3,#dfe9f3);
+    color:#333;
+}
+
+/* Header */
+header{
+    background: linear-gradient(135deg,#1f2c3e,#2c3e50);
+    color:#fff;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+header h1{
+    font-size:1.8rem;
+}
+
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+    position:relative;
+}
+
+nav a::after{
+    content:'';
+    position:absolute;
+    width:0;
+    height:2px;
+    background:#f39c12;
+    left:0;
+    bottom:-3px;
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* Hero */
+.hero{
+    position:relative;
+    height:450px;
+    margin:30px;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+/* Slider images */
+.slider-image{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    transition:opacity 1s ease-in-out, transform 6s ease;
+}
+
+.slider-image.active{
+    opacity:1;
+    transform:scale(1.05);
+}
+
+/* Gradient + graphic overlay */
+.slider-overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background: linear-gradient(
+        135deg,
+        rgba(0,0,0,0.6),
+        rgba(41,128,185,0.4)
+    );
+    backdrop-filter: blur(2px);
+    z-index:1;
+}
+
+/* Hero content */
+.hero-content{
+    position:absolute;
+    top:30%;
+    left:50px;
+    z-index:2;
+    color:#fff;
+    max-width:500px;
+}
+
+.hero-content h2{
+    font-size:2.5rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:1.1rem;
+    margin-bottom:20px;
+}
+
+.hero-content button{
+    padding:12px 25px;
+    background:linear-gradient(135deg,#e67e22,#f39c12);
+    border:none;
+    color:#fff;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-content button:hover{
+    transform:scale(1.05);
+}
+
+/* Features */
+.features{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:40px 20px;
+}
+
+.feature-card{
+    background:#fff;
+    width:230px;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+}
+
+.feature-card img{
+    width:100%;
+    height:140px;
+    object-fit:cover;
+}
+
+.feature-card h3{
+    padding:10px;
+    color:#2980b9;
+}
+
+.feature-card p{
+    padding:0 10px 15px;
+    color:#555;
+}
+
+/* Footer */
+footer{
+    background:#2c3e50;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .feature-card{width:45%;}
+}
+
+@media(max-width:500px){
+    .feature-card{width:90%;}
+    .hero-content h2{font-size:1.8rem;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <h1>LearnPro LMS</h1>
+    <nav>
+        <a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/home.html">Home</a>&nbsp;&nbsp;&nbsp;
+        <a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/courses.html">Courses</a>&nbsp;&nbsp;&nbsp;
+        <a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/support.html">Support</a>&nbsp;&nbsp;&nbsp;
+        <a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/Dashboard.html">Dashboard</a>&nbsp;&nbsp;&nbsp;
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+
+<img class="slider-image active" src="https://images.pexels.com/photos/4144224/pexels-photo-4144224.jpeg">
+<img class="slider-image" src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg">
+<img class="slider-image" src="https://images.pexels.com/photos/5212345/pexels-photo-5212345.jpeg">
+
+<div class="slider-overlay"></div>
+
+<div class="hero-content">
+    <h2>Learn Anywhere, Anytime</h2>
+    <p>Interactive courses, quizzes, and modern learning tools.</p>
+    <button>Start Learning</button>
+</div>
+
+</section>
+
+<!-- Features -->
+<section class="features">
+
+<div class="feature-card">
+<img src="https://images.pexels.com/photos/5905709/pexels-photo-5905709.jpeg">
+<h3>Quizzes</h3>
+<p>Test your knowledge</p>
+</div>
+
+<div class="feature-card">
+<img src="https://images.pexels.com/photos/4145195/pexels-photo-4145195.jpeg">
+<h3>Online Classes</h3>
+<p>Live & recorded sessions</p>
+</div>
+
+<div class="feature-card">
+<img src="https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg">
+<h3>Study Notes</h3>
+<p>Download notes easily</p>
+</div>
+
+<div class="feature-card">
+<img src="https://images.pexels.com/photos/4144222/pexels-photo-4144222.jpeg">
+<h3>Assignments</h3>
+<p>Track your tasks</p>
+</div>
+
+<div class="feature-card">
+<img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg">
+<h3>Resources</h3>
+<p>Extra materials & tools</p>
+</div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+<p>&copy; 2026 LearnPro LMS</p>
+</footer>
+
+<!-- Slider Script -->
+<script>
+let current=0;
+const slides=document.querySelectorAll('.slider-image');
+
+function showSlide(index){
+    slides.forEach((slide,i)=>{
+        slide.classList.remove('active');
+        if(i===index) slide.classList.add('active');
+    });
+}
+
+function nextSlide(){
+    current=(current+1)%slides.length;
+    showSlide(current);
+}
+
+setInterval(nextSlide,4000);
+</script>
+
+</body>
+</html>

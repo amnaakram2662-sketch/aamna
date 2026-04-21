@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support - LearnPro LMS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* Global */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Roboto',sans-serif;
+}
+
+body{
+background:#f4f6f8;
+}
+
+/* Header */
+header{
+background:#2c3e50;
+color:#fff;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:#fff;
+margin:0 15px;
+text-decoration:none;
+}
+
+nav a:hover{
+color:#f39c12;
+}
+
+/* Hero Section */
+
+.support-hero{
+height:300px;
+background:url('https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+color:#fff;
+position:relative;
+}
+
+.support-hero::after{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+}
+
+.support-hero h1{
+z-index:1;
+font-size:2.5rem;
+}
+
+/* Help Cards */
+
+.help-section{
+padding:50px 20px;
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.help-card{
+background:#fff;
+width:250px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+padding:20px;
+transition:0.3s;
+}
+
+.help-card:hover{
+transform:translateY(-8px);
+}
+
+.help-card img{
+width:80px;
+margin-bottom:15px;
+}
+
+.help-card h3{
+color:#2980b9;
+margin-bottom:10px;
+}
+
+.help-card p{
+font-size:0.9rem;
+color:#555;
+}
+
+/* FAQ Section */
+
+.faq{
+padding:40px;
+max-width:800px;
+margin:auto;
+}
+
+.faq h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.faq-item{
+background:#fff;
+margin-bottom:10px;
+padding:15px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.faq-item:hover{
+background:#ecf0f1;
+}
+
+/* Contact Form */
+
+.contact{
+padding:40px;
+background:#fff;
+max-width:600px;
+margin:40px auto;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.contact input, .contact textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+.contact button{
+width:100%;
+padding:12px;
+background:#e67e22;
+color:#fff;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.contact button:hover{
+background:#d35400;
+}
+
+/* Footer */
+
+footer{
+background:#2c3e50;
+color:#fff;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+<h1>LearnPro LMS</h1>
+<nav>
+<a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/home.html">Home</a>&nbsp;&nbsp;&nbsp;
+        <a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/courses.html">Courses</a>&nbsp;&nbsp;&nbsp;
+        <a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/support.html">Support</a>&nbsp;&nbsp;&nbsp;
+        <a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/Dashboard.html">Dashboard</a>&nbsp;&nbsp;&nbsp;
+    
+</nav>
+</header>
+
+<!-- Hero -->
+<section class="support-hero">
+<h1>How Can We Help You?</h1>
+</section>
+
+<!-- Help Cards -->
+<section class="help-section">
+
+<div class="help-card">
+<img src="https://cdn-icons-png.flaticon.com/512/1828/1828817.png">
+<h3>Account Help</h3>
+<p>Manage login, password and profile settings</p>
+</div>
+
+<div class="help-card">
+<img src="https://cdn-icons-png.flaticon.com/512/1048/1048953.png">
+<h3>Courses</h3>
+<p>Access lessons, videos and materials easily</p>
+</div>
+
+<div class="help-card">
+<img src="https://cdn-icons-png.flaticon.com/512/906/906334.png">
+<h3>Assignments</h3>
+<p>Submit and track your tasks efficiently</p>
+</div>
+
+<div class="help-card">
+<img src="https://cdn-icons-png.flaticon.com/512/942/942748.png">
+<h3>Technical Support</h3>
+<p>Fix issues and bugs quickly</p>
+</div>
+
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">How do I enroll in a course?</div>
+<div class="faq-item">How to submit assignments?</div>
+<div class="faq-item">How to reset my password?</div>
+<div class="faq-item">Can I download study materials?</div>
+
+</section>
+
+<!-- Contact Form -->
+<section class="contact">
+
+<h2>Contact Support</h2>
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="4" placeholder="Describe your issue"></textarea>
+<button>Submit Request</button>
+
+</section>
+
+<!-- Footer -->
+<footer>
+<p>&copy; 2026 LearnPro LMS | Support Center</p>
+</footer>
+
+</body>
+</html>

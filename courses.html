@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LearnPro LMS - Home</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* Animated Gradient Background */
+
+body{
+background:linear-gradient(-45deg,#1e3c72,#2e8b57,#00c6ff,#1e3c72);
+background-size:400% 400%;
+animation:gradientBG 10s ease infinite;
+color:white;
+}
+
+@keyframes gradientBG{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:rgba(0,0,0,0.2);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-size:24px;
+font-weight:600;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:16px;
+transition:.3s;
+}
+
+.menu a:hover{
+color:#ffd369;
+}
+
+/* HERO SECTION */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 10%;
+flex-wrap:wrap;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:45px;
+margin-bottom:20px;
+}
+
+.hero-text p{
+opacity:.9;
+margin-bottom:25px;
+}
+
+.hero-text button{
+padding:12px 25px;
+border:none;
+background:#ffd369;
+color:black;
+border-radius:30px;
+cursor:pointer;
+font-weight:600;
+}
+
+/* HERO IMAGE */
+
+.hero img{
+width:400px;
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0px);}
+}
+
+/* SEARCH BAR */
+
+.search{
+display:flex;
+justify-content:center;
+margin-top:40px;
+}
+
+.search input{
+width:350px;
+padding:12px;
+border:none;
+border-radius:30px 0 0 30px;
+}
+
+.search button{
+padding:12px 20px;
+border:none;
+background:#ffd369;
+border-radius:0 30px 30px 0;
+cursor:pointer;
+}
+
+/* FEATURES */
+
+.features{
+padding:80px 10%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+/* CARD */
+
+.card{
+background:white;
+color:#333;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(0,0,0,0.3);
+}
+
+.card img{
+width:80px;
+margin-bottom:15px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+/* IMAGE SECTION */
+
+.gallery{
+padding:80px 10%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,0.3);
+margin-top:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div class="logo">LearnPro LMS</div>
+
+<div class="menu">
+    <a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/home.html">Home</a>&nbsp;&nbsp;&nbsp;
+        <a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/courses.html">Courses</a>&nbsp;&nbsp;&nbsp;
+        <a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/support.html">Support</a>&nbsp;&nbsp;&nbsp;
+        <a href="file:///C:/Users/S.K%20Tech/OneDrive/Desktop/LMS/Dashboard.html">Dashboard</a>&nbsp;&nbsp;&nbsp;
+    
+</div>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Learn Anything Online</h1>
+
+<p>Explore thousands of lectures and courses from school, college and university subjects.</p>
+
+<button>Start Learning</button>
+
+</div>
+
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png">
+
+</section>
+
+<!-- SEARCH -->
+
+<div class="search">
+
+<input type="text" placeholder="Search lectures, courses, topics...">
+
+<button>Search</button>
+
+</div>
+
+<!-- FEATURES -->
+
+<style>
+
+/* Smooth scroll */
+html{
+scroll-behavior:smooth;
+}
+
+/* FEATURES SECTION */
+
+.features{
+padding:80px 10%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+/* CLICKABLE CARD LINK */
+
+.feature-link{
+text-decoration:none;
+}
+
+/* CARD DESIGN */
+
+.feature-card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+transition:0.4s;
+color:#333;
+text-align:center;
+}
+
+.feature-card:hover{
+transform:translateY(-12px) scale(1.03);
+box-shadow:0 20px 40px rgba(0,0,0,0.3);
+}
+
+.feature-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.feature-card h3{
+margin-top:15px;
+}
+
+.feature-card p{
+padding:10px;
+font-size:14px;
+color:#666;
+}
+
+/* SECTIONS (Quizzes, Notes etc) */
+
+.section-box{
+margin:60px 10%;
+padding:40px;
+border-radius:15px;
+background:linear-gradient(135deg,#ffffff,#f0f0f0);
+color:#333;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* QUIZ / ASSIGNMENT CARDS */
+
+.inner-card{
+background:white;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.inner-card:hover{
+transform:scale(1.02);
+}
+
+.btn{
+display:inline-block;
+margin-top:10px;
+background:#1e3c72;
+color:white;
+padding:8px 15px;
+border-radius:20px;
+text-decoration:none;
+font-size:14px;
+}
+
+.btn:hover{
+background:#2e8b57;
+}
+
+</style>
+
+
+<!-- FEATURES SECTION -->
+<section class="features">
+
+<a href="#quiz-section" class="feature-link">
+<div class="feature-card">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+<h3>Quizzes</h3>
+<p>Check Your Knowledge with Fun Quizzes</p>
+</div>
+</a>
+
+<a href="#class-section" class="feature-link">
+<div class="feature-card">
+<img src="https://images.pexels.com/photos/4145195/pexels-photo-4145195.jpeg">
+<h3>Online Classes</h3>
+<p>Live & Recorded Sessions</p>
+</div>
+</a>
+
+<a href="#notes-section" class="feature-link">
+<div class="feature-card">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+<h3>Study Notes</h3>
+<p>Download Comprehensive Notes</p>
+</div>
+</a>
+
+<a href="#assignment-section" class="feature-link">
+<div class="feature-card">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+<h3>Assignments</h3>
+<p>Submit and Track Tasks Easily</p>
+</div>
+</a>
+
+<a href="#resource-section" class="feature-link">
+<div class="feature-card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+<h3>Resource Hub</h3>
+<p>Extra Learning Materials & Tools</p>
+</div>
+</a>
+
+</section>
+
+
+<!-- QUIZZES SECTION -->
+<section id="quiz-section" class="section-box">
+
+<h2>🧠 Programming Quizzes</h2>
+
+<div class="inner-card">
+<h3>HTML Quiz</h3>
+<p>Test your HTML skills.</p>
+<a href="#" class="btn">Start Quiz</a>
+</div>
+
+<div class="inner-card">
+<h3>JavaScript Quiz</h3>
+<p>Practice JavaScript concepts.</p>
+<a href="#" class="btn">Start Quiz</a>
+</div>
+
+</section>
+
+
+<!-- ONLINE CLASSES -->
+<section id="class-section" class="section-box">
+
+<h2>🎥 Online Classes</h2>
+
+<iframe width="100%" height="250" src="https://www.youtube.com/embed/pQN-pnXPaVg"></iframe>
+
+</section>
+
+
+<!-- NOTES SECTION -->
+<section id="notes-section" class="section-box">
+
+<h2>📚 Study Notes</h2>
+
+<div class="inner-card">
+<h3>HTML Notes</h3>
+<a href="https://www.w3schools.com/html/" class="btn">Open Notes</a>
+</div>
+
+<div class="inner-card">
+<h3>CSS Notes</h3>
+<a href="https://www.w3schools.com/css/" class="btn">Open Notes</a>
+</div>
+
+</section>
+
+
+<!-- ASSIGNMENTS -->
+<section id="assignment-section" class="section-box">
+
+<h2>📝 Assignments</h2>
+
+<div class="inner-card">
+<h3>Build Portfolio Website</h3>
+<p>Create a personal site using HTML & CSS.</p>
+</div>
+
+<div class="inner-card">
+<h3>JavaScript Calculator</h3>
+<p>Build a calculator using JS.</p>
+</div>
+
+</section>
+
+
+<!-- RESOURCES -->
+<section id="resource-section" class="section-box">
+
+<h2>📂 Resource Hub</h2>
+
+<div class="inner-card">
+<p>Extra coding tools and resources.</p>
+<a href="https://developer.mozilla.org/" class="btn">Explore</a>
+</div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery">
+
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+
+<img src="https://images.unsplash.com/photo-1584697964403-3a5a1d9e7f5a">
+
+</section>
+
+<footer>
+
+© 2026 LearnPro LMS | Online Learning Platform
+
+</footer>
+
+</body>
+</html>
